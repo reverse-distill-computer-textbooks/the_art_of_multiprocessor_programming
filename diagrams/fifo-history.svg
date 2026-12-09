@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 286" role="img" aria-labelledby="title desc">
+<title id="title">Two possible FIFO histories</title>
+<desc id="desc">In the first case pop overlaps push and can return empty. In the second case push returns before pop starts. An empty return in the latter case is impossible without another pop.</desc>
+<rect width="680" height="286" rx="16" fill="#eff6fa"/>
+<g fill="#15364f" font-family="system-ui,sans-serif" font-size="17">
+<text x="24" y="34" font-weight="bold">Overlap: an empty pop is allowed</text>
+<text x="24" y="81">push(9)</text><text x="24" y="120">pop() → empty</text>
+<text x="24" y="172" font-weight="bold">No overlap: an empty pop is impossible</text>
+<text x="24" y="219">push(9)</text><text x="24" y="258">pop() → empty</text>
+</g>
+<path d="M190 75 H590 M280 114 H440 M190 213 H345 M400 252 H570" stroke-width="12" stroke-linecap="round" stroke="#346383"/>
+<path d="M190 65 v20 M590 65 v20 M280 104 v20 M440 104 v20 M190 203 v20 M345 203 v20 M400 242 v20 M570 242 v20" stroke-width="2" stroke="#0b334c"/>
+</svg>

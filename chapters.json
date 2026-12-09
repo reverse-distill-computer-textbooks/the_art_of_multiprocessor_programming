@@ -1,0 +1,117 @@
+[
+  {
+    "file": "chapters/00.md",
+    "title": "Start here · Reasoning about concurrent programs",
+    "part": "Orientation"
+  },
+  {
+    "file": "chapters/01.md",
+    "title": "01 · Introduction",
+    "part": "Introduction"
+  },
+  {
+    "file": "chapters/02.md",
+    "title": "02 · Mutual Exclusion",
+    "part": "I · Principles"
+  },
+  {
+    "file": "chapters/03.md",
+    "title": "03 · Concurrent Objects",
+    "part": "I · Principles"
+  },
+  {
+    "file": "chapters/04.md",
+    "title": "04 · Foundations of Shared Memory",
+    "part": "I · Principles"
+  },
+  {
+    "file": "chapters/05.md",
+    "title": "05 · Comparing Synchronization Primitives",
+    "part": "I · Principles"
+  },
+  {
+    "file": "chapters/06.md",
+    "title": "06 · Universality of Consensus",
+    "part": "I · Principles"
+  },
+  {
+    "file": "chapters/07.md",
+    "title": "07 · Spin Locks and Contention",
+    "part": "II · Practice"
+  },
+  {
+    "file": "chapters/08.md",
+    "title": "08 · Monitors and Blocking Synchronization",
+    "part": "II · Practice"
+  },
+  {
+    "file": "chapters/09.md",
+    "title": "09 · Linked Lists: The Role of Locking",
+    "part": "II · Practice"
+  },
+  {
+    "file": "chapters/10.md",
+    "title": "10 · Queues, Memory Management, and the ABA Problem",
+    "part": "II · Practice"
+  },
+  {
+    "file": "chapters/11.md",
+    "title": "11 · Stacks and Elimination",
+    "part": "II · Practice"
+  },
+  {
+    "file": "chapters/12.md",
+    "title": "12 · Counting, Sorting, and Distributed Coordination",
+    "part": "II · Practice"
+  },
+  {
+    "file": "chapters/13.md",
+    "title": "13 · Concurrent Hashing and Natural Parallelism",
+    "part": "II · Practice"
+  },
+  {
+    "file": "chapters/14.md",
+    "title": "14 · Skiplists and Balanced Search",
+    "part": "II · Practice"
+  },
+  {
+    "file": "chapters/15.md",
+    "title": "15 · Priority Queues",
+    "part": "II · Practice"
+  },
+  {
+    "file": "chapters/16.md",
+    "title": "16 · Scheduling and Work Distribution",
+    "part": "II · Practice"
+  },
+  {
+    "file": "chapters/17.md",
+    "title": "17 · Data Parallelism",
+    "part": "II · Practice"
+  },
+  {
+    "file": "chapters/18.md",
+    "title": "18 · Barriers",
+    "part": "II · Practice"
+  },
+  {
+    "file": "chapters/19.md",
+    "title": "19 · Optimism and Manual Memory Management",
+    "part": "II · Practice"
+  },
+  {
+    "file": "chapters/20.md",
+    "title": "20 · Transactional Programming",
+    "part": "II · Practice"
+  },
+  {
+    "file": "chapters/a.md",
+    "title": "A · Software basics",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/b.md",
+    "title": "B · Hardware basics",
+    "part": "Appendices"
+  }
+]
